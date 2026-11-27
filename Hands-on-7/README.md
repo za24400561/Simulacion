@@ -1,7 +1,6 @@
 # Hands-on 7 - Sistema multiagente de simulación en JADE
+Villalobos Alvarado Alma Belen
 
-Alumna: Alma Belén Villalobos Alvarado
-Materia: Simulación - Dr. José Antonio Aviña Méndez
 
 ## Qué hace el programa
 
@@ -35,7 +34,3 @@ java -cp jade.jar;bin jade.Boot -agents "PredictiveAgent:PredictiveAgent;Stochas
 
 Para probar otro caso, cambia `datos_slr.properties` por alguno de los otros archivos de datos.
 
-## Notas
-
-- En el ejemplo de regresión múltiple con X1=1,2,3 y X2=10,20,30 las variables son colineales (X2 = 10 por X1), por eso no se puede ajustar y el agente avisa. Para ese caso se usa `grado=2` o los datos de `datos_mlr.properties`.
-- La función de potencia del agente estocástico es una semionda senoidal que supuse, se puede cambiar en el método `potencia`.
